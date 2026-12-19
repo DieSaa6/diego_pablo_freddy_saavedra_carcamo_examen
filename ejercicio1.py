@@ -1,3 +1,4 @@
+# Sistema de gestión de la ferretería TecnoTools
 def mostrar_menu():
     print("\n========== MENÚ PRINCIPAL ==========")
     print("1. Unidades por categoría")
